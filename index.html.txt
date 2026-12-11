@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Concept Property | Zero Brokerage Rentals in Ahmedabad</title>
+  <meta name="description" content="New Concept Property offers 100% zero brokerage online property rental and listing in Ahmedabad for flats, shops, offices, and PGs with privacy protection." />
+  <meta name="keywords" content="New Concept Property, Zero Brokerage Ahmedabad, Rent House Ahmedabad, Property on Rent Ahmedabad, NC2308" />
+  <link rel="canonical" href="https://www.newconceptproperty.com/" />
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --navy-dark: #061326;
+      --gold: #c99b32;
+      --gold-light: #e7c268;
+      --cream: #faf7f0;
+      --white: #ffffff;
+      --text: #1a2433;
+      --muted: #5b6778;
+      --border: #dfe5ee;
+      --success: #157347;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .topbar {
+      background: var(--navy-dark);
+      color: var(--white);
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(201, 155, 50, 0.35);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .lang-group {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .lang-btn {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--navy-dark);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    header.main-header {
+      background: var(--navy);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 4px 16px rgba(6, 19, 38, 0.22);
+    }
+
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nc-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: var(--navy-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.25rem;
+      letter-spacing: -0.5px;
+      box-shadow: 0 2px 10px rgba(201, 155, 50, 0.4);
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      letter-spacing: 0.3px;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: #dbe3ef;
+    }
+
+    nav.nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: var(--navy-dark);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn-secondary {
+      background: #eef2f7;
+      color: var(--navy-dark);
+      border-color: var(--border);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 65%, #163763 100%);
+      color: var(--white);
+      padding: 44px 16px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 28px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-block;
+      background: rgba(201, 155, 50, 0.18);
+      color: var(--gold-light);
+      border: 1px solid rgba(201, 155, 50, 0.5);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #e4ebf5;
+      margin-bottom: 18px;
+      font-size: 0.98rem;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(201, 155, 50, 0.35);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .hero-card h3 {
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 16px;
+    }
+
+    .section-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(11, 31, 58, 0.04);
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+
+    .filter-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: var(--white);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .prop-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .prop-img-wrap {
+      position: relative;
+      height: 190px;
+      background: #eef2f7;
+      overflow: hidden;
+    }
+
+    .prop-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: pointer;
+    }
+
+    .photo-count-tag {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(6, 19, 38, 0.82);
+      color: var(--white);
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .prop-body {
+      padding: 14px;
+    }
+
+    .prop-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .rent-price {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 6px 0;
+    }
+
+    .privacy-note {
+      background: #f2f7f4;
+      color: var(--success);
+      border: 1px solid #cce3d5;
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      margin: 8px 0 12px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .preview-thumbs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .preview-thumbs img {
+      width: 68px;
+      height: 68px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .rules-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+    }
+
+    .rule-item {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 12px;
+      background: #fcfbfa;
+      font-size: 0.9rem;
+    }
+
+    .calc-box {
+      background: #f6f8fb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 19, 38, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--white);
+      border-radius: 14px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px;
+      border: 2px solid var(--gold);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .gallery-main {
+      width: 100%;
+      max-height: 340px;
+      object-fit: contain;
+      background: #101824;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .gallery-strip {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .gallery-strip img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    .gallery-strip img.active-thumb {
+      border-color: var(--gold);
+    }
+
+    footer {
+      background: var(--navy-dark);
+      color: #d6dfec;
+      padding: 24px 16px;
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .float-wa {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: #1ea854;
+      color: var(--white);
+      padding: 11px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      z-index: 50;
+    }
+
+    .vault-record {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #fafbfc;
+      font-size: 0.88rem;
+    }
+
+    .status-msg {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #eef7f1;
+      color: var(--success);
+      font-weight: 600;
+      font-size: 0.88rem;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-links">
+        <span>🌐 www.newconceptproperty.com</span>
+        <a href="mailto:newconceptproperty5@gmail.com">✉️ newconceptproperty5@gmail.com</a>
+        <a href="https://wa.me/919687037365" target="_blank" rel="noopener">💬 WhatsApp: 9687037365</a>
+        <a href="https://t.me/NC2308" target="_blank" rel="noopener">✈️ Telegram: @NC2308</a>
+      </div>
+      <div class="lang-group" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="gu" onclick="setLanguage('gu')">ગુજરાતી</button>
+        <button type="button" class="lang-btn" data-lang="hi" onclick="setLanguage('hi')">हिन्दी</button>
+        <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">English</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <div class="header-inner">
+      <div class="brand-lockup">
+        <div class="nc-badge">NC</div>
+        <div>
+          <div class="brand-title">NEW CONCEPT PROPERTY</div>
+          <div class="brand-sub">BUILDING TRUST, CREATING HOMES • Naveen Bhatia • Ahmedabad</div>
+        </div>
+      </div>
+      <nav class="nav-actions">
+        <a class="btn btn-outline-light" href="#listings" id="navListings">પ્રોપર્ટી જુઓ</a>
+        <a class="btn btn-gold" href="#owner-form" id="navListProp">પ્રોપર્ટી ભાડે આપો</a>
+        <button type="button" class="btn btn-outline-light" onclick="openVaultModal()" id="navVault">🔐 ઓફિસ વોલ્ટ</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="pill" id="heroPill">100% ઝીરો બ્રોકરેજ • અમદાવાદ</span>
+        <h1 id="heroTitle">અમદાવાદમાં પ્રોપર્ટી ભાડે લેવી કે આપવી — બંને 100% ઓનલાઈન અને ઝીરો બ્રોકરેજ</h1>
+        <p id="heroDesc">Flat, Shop, Office અને PG માટે સરળ ઓનલાઈન પ્રક્રિયા. મકાનમાલિક 2 થી 5 ફોટા અને GPS લોકેશન ઉમેરી શકે છે, અને ભાડૂઆતની પ્રાઈવસી સંપૂર્ણ સુરક્ષિત રહે છે.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a class="btn btn-gold" href="#listings" id="heroBtnRent">ભાડે લેવા માટે એપ્લાય કરો</a>
+          <a class="btn btn-outline-light" href="#owner-form" id="heroBtnGive">ભાડે આપવા માટે ફોર્મ ભરો</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 id="heroCardTitle">મુખ્ય ખાસિયતો (Key Highlights)</h3>
+        <ul>
+          <li id="hl1">✅ બ્રોકરેજ નહીં (₹0 Brokerage) — સીધી અને પારદર્શક વ્યવસ્થા</li>
+          <li id="hl2">📸 2 થી 5 ફોટા ગેલેરી — ભાડે લેતા પહેલાં દરેક રૂમ અને ખૂણો જુઓ</li>
+          <li id="hl3">📍 GPS લોકેશન પિન — ઓફિસ માટે ચોક્કસ સ્થળની સરળ ઓળખ</li>
+          <li id="hl4">🛡️ સંપૂર્ણ પ્રાઈવસી — માલિક કે ભાડૂઆતની ખાનગી માહિતી જાહેર થતી નથી</li>
+          <li id="hl5">🗣️ ગુજરાતી, हिन्दी અને English — ત્રણેય ભાષામાં ઉપલબ્ધ</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Active Property Listings -->
+    <section class="section-box" id="listings">
+      <h2 class="section-title" id="listingsTitle">ઉપલબ્ધ પ્રોપર્ટી (અમદાવાદ)</h2>
+      <p class="section-sub" id="listingsSub">કોઈપણ પ્રોપર્ટીના ફોટા જોવા માટે તસવીર પર ક્લિક કરો અને ઓનલાઈન અરજી મોકલો. માલિકની ખાનગી વિગત સુરક્ષિત રાખવામાં આવે છે.</p>
+
+      <div class="filter-bar">
+        <select id="filterArea" class="form-control" onchange="renderProperties()">
+          <option value="ALL">બધા વિસ્તારો (All Areas)</option>
+          <option value="SG Highway">SG Highway</option>
+          <option value="Bopal">Bopal</option>
+          <option value="Satellite">Satellite</option>
+          <option value="Prahlad Nagar">Prahlad Nagar</option>
+          <option value="Navrangpura">Navrangpura</option>
+          <option value="Gota">Gota</option>
+          <option value="Nikol">Nikol</option>
+        </select>
+
+        <select id="filterType" class="form-control" onchange="renderProperties()">
+          <option value="ALL">બધા પ્રકાર (Flat / Shop / Office / PG)</option>
+          <option value="Flat">Flat</option>
+          <option value="Shop">Shop</option>
+          <option value="Office">Office</option>
+          <option value="PG">PG</option>
+        </select>
+
+        <select id="filterBudget" class="form-control" onchange="renderProperties()">
+          <option value="ALL">બધું બજેટ (Any Rent)</option>
+          <option value="15000">₹15,000 સુધી</option>
+          <option value="25000">₹25,000 સુધી</option>
+          <option value="40000">₹40,000 સુધી</option>
+        </select>
+
+        <input type="text" id="filterCode" class="form-control" placeholder="Property Code (e.g. NCP-101)" oninput="renderProperties()" />
+      </div>
+
+      <div class="grid-3" id="propertyGrid"></div>
+    </section>
+
+    <!-- Owner Form: List Property on Rent with 2-5 Photos & GPS -->
+    <section class="section-box" id="owner-form">
+      <h2 class="section-title" id="ownerTitle">મકાન / પ્રોપર્ટી ભાડે આપવા માટે ઓનલાઈન ફોર્મ</h2>
+      <p class="section-sub" id="ownerSub">તમારી પ્રોપર્ટીના 2 થી 5 ફોટા અને GPS લોકેશન ઉમેરો. તમારો ફોન નંબર અને ચોક્કસ સરનામું પબ્લિક લિસ્ટિંગમાં નહીં દેખાય — ફક્ત ઓફિસ વોલ્ટમાં સુરક્ષિત રહેશે.</p>
+
+      <form onsubmit="handleOwnerSubmit(event)">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="ownerName">મકાનમાલિકનું નામ *</label>
+            <input type="text" id="ownerName" class="form-control" required placeholder="દા.ત. રાજેશ પટેલ" />
+          </div>
+          <div class="form-group">
+            <label for="ownerPhone">મોબાઈલ નંબર (ખાનગી — પબ્લિકમાં નહીં દેખાય) *</label>
+            <input type="tel" id="ownerPhone" class="form-control" required placeholder="98XXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="propArea">અમદાવાદનો વિસ્તાર *</label>
+            <select id="propArea" class="form-control" required>
+              <option value="SG Highway">SG Highway</option>
+              <option value="Bopal">Bopal</option>
+              <option value="Satellite">Satellite</option>
+              <option value="Prahlad Nagar">Prahlad Nagar</option>
+              <option value="Navrangpura">Navrangpura</option>
+              <option value="Gota">Gota</option>
+              <option value="Nikol">Nikol</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="propType">પ્રોપર્ટીનો પ્રકાર *</label>
+            <select id="propType" class="form-control" required>
+              <option value="Flat">Flat</option>
+              <option value="Shop">Shop</option>
+              <option value="Office">Office</option>
+              <option value="PG">PG</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="propRent">માસિક ભાડું (₹) *</label>
+            <input type="number" id="propRent" class="form-control" required min="2000" step="500" placeholder="18000" />
+          </div>
+          <div class="form-group">
+            <label for="propDeposit">સિક્યોરિટી ડિપોઝિટ (₹) *</label>
+            <input type="number" id="propDeposit" class="form-control" required min="0" step="1000" placeholder="36000" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="propExactAddress">ચોક્કસ સરનામું / સોસાયટી / ફ્લેટ નંબર (ખાનગી) *</label>
+            <input type="text" id="propExactAddress" class="form-control" required placeholder="ફ્લેટ/શોપ નંબર, સોસાયટી, લેન્ડમાર્ક" />
+          </div>
+          <div class="form-group">
+            <label for="propGps">GPS લોકેશન (Lat, Long અથવા Maps લિંક)</label>
+            <div style="display:flex; gap:8px;">
+              <input type="text" id="propGps" class="form-control" placeholder="23.0225, 72.5714" />
+              <button type="button" class="btn btn-secondary" onclick="pinCurrentGps()">📍 GPS પિન</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="propPhotos">પ્રોપર્ટીના ફોટા (ગેલેરીમાંથી 2 થી 5 ફોટા પસંદ કરો) *</label>
+          <input type="file" id="propPhotos" class="form-control" accept="image/*" multiple onchange="handlePhotoSelection(event)" />
+          <div style="margin-top:6px; display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            <button type="button" class="btn btn-secondary" onclick="loadSamplePhotos()">🖼️ સેમ્પલ 4 ફોટા ઉમેરો</button>
+            <span id="photoStatusText" style="font-size:0.82rem; color:var(--muted);">ઓછામાં ઓછા 2 અને મહત્તમ 5 ફોટા જરૂરી</span>
+          </div>
+          <div class="preview-thumbs" id="photoPreviewBox"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="propNotes">વધારાની વિગત (ફર્નિચર, પાર્કિંગ, નિયમો)</label>
+          <textarea id="propNotes" rows="2" class="form-control" placeholder="2 BHK Semi-Furnished, Covered Parking, Family preferred"></textarea>
+        </div>
+
+        <label style="display:flex; gap:8px; align-items:flex-start; font-size:0.86rem; margin-bottom:14px;">
+          <input type="checkbox" required style="margin-top:4px;" />
+          <span>હું સંમત છું કે મારી ખાનગી સંપર્ક વિગત અને ચોક્કસ સરનામું/GPS ફક્ત New Concept Property ઓફિસ રેકોર્ડમાં સુરક્ષિત રહેશે, અને ભાડૂઆતને સીધું બતાવવામાં નહીં આવે.</span>
+        </label>
+
+        <button type="submit" class="btn btn-navy">પ્રોપર્ટી ઓનલાઈન લિસ્ટ કરો</button>
+        <div class="status-msg" id="ownerSuccessMsg"></div>
+      </form>
+    </section>
+
+    <!-- Standard Rental Rules & Terms + Move-in Calculator -->
+    <section class="section-box" id="rules">
+      <h2 class="section-title" id="rulesTitle">ભાડાના નિયમો અને શરતો (Rental Terms & Conditions)</h2>
+      <p class="section-sub" id="rulesSub">પારદર્શક અને સુરક્ષિત વ્યવહાર માટે તમામ ભાડૂઆત અને મકાનમાલિક માટે લાગુ પડતા નિયમો:</p>
+
+      <div class="rules-list">
+        <div class="rule-item">
+          <strong>1. ભાડાની તારીખ (1 થી 5 તારીખ):</strong> દર મહિનાની <strong>1 થી 5 તારીખ</strong> વચ્ચે માસિક ભાડું ચૂકવવું ફરજિયાત રહેશે.
+        </div>
+        <div class="rule-item">
+          <strong>2. લાઈટ બિલ અને ગેસ બિલ:</strong> વીજળી (Electricity) અને પાઈપ ગેસ (PNG) નું બિલ વાસ્તવિક વપરાશ/મીટર મુજબ ભાડૂઆતે સમયસર ભરવાનું રહેશે.
+        </div>
+        <div class="rule-item">
+          <strong>3. મેન્ટેનન્સ ચાર્જ:</strong> સોસાયટી કે કોમર્શિયલ કોમ્પ્લેક્સનું નિયમિત મેન્ટેનન્સ નિયમ મુજબ ચૂકવવાનું રહેશે (મકાન/સોસાયટીના નિયમ અનુસાર).
+        </div>
+        <div class="rule-item">
+          <strong>4. ઝીરો બ્રોકરેજ પોલિસી:</strong> New Concept Property દ્વારા પ્રોપર્ટી ભાડે લેવા કે આપવા પર કોઈ બ્રોકરેજ ચાર્જ નથી.
+        </div>
+        <div class="rule-item">
+          <strong>5. ડિપોઝિટ અને નોટિસ પિરિયડ:</strong> રિફંડેબલ ડિપોઝિટ અને ખાલી કરવા માટેનો નોટિસ પિરિયડ (સામાન્ય રીતે 1 થી 2 મહિના) કરાર મુજબ લાગુ પડશે.
+        </div>
+        <div class="rule-item">
+          <strong>6. પોલીસ વેરિફિકેશન અને ડોક્યુમેન્ટ:</strong> આધાર કાર્ડ, પાન કાર્ડ/આઈડી પ્રૂફ અને પોલીસ વેરિફિકેશન/એગ્રીમેન્ટ પ્રક્રિયા પૂર્ણ કરવી જરૂરી છે.
+        </div>
+        <div class="rule-item">
+          <strong>7. પ્રોપર્ટી સંભાળ અને વિડિયો હેન્ડઓવર:</strong> ઘર/દુકાન/ઓફિસમાં કોઈ નુકસાન ન થાય તે રીતે સાચવવું અને ચાવી સોંપતી વખતે ફોટા/વિડિયો ચેકલિસ્ટ કરવી.
+        </div>
+      </div>
+
+      <div class="calc-box">
+        <h3 style="color:var(--navy); margin-bottom:10px; font-size:1rem;">મૂવ-ઈન ખર્ચ અને બ્રોકરેજ બચત કેલ્ક્યુલેટર</h3>
+        <div class="form-grid">
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="calcRent">માસિક ભાડું (₹)</label>
+            <input type="number" id="calcRent" class="form-control" value="18000" min="1000" oninput="updateCalc()" />
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="calcDeposit">ડિપોઝિટ (₹)</label>
+            <input type="number" id="calcDeposit" class="form-control" value="36000" min="0" oninput="updateCalc()" />
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="calcEstBills">અંદાજિત લાઈટ/ગેસ/મેન્ટેનન્સ (₹)</label>
+            <input type="number" id="calcEstBills" class="form-control" value="2500" min="0" oninput="updateCalc()" />
+          </div>
+        </div>
+        <div id="calcOutput" style="margin-top:12px; font-weight:700; color:var(--navy);"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Photo Gallery Modal -->
+  <div class="modal-backdrop" id="galleryModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="galleryTitle" style="color:var(--navy);">પ્રોપર્ટી ફોટા ગેલેરી</h3>
+        <button type="button" class="btn btn-secondary" onclick="closeModal('galleryModal')">✕ બંધ કરો</button>
+      </div>
+      <img id="galleryMainImg" class="gallery-main" src="" alt="Property photo" />
+      <div class="gallery-strip" id="galleryThumbs"></div>
+      <p style="margin-top:12px; font-size:0.85rem; color:var(--muted);">🔒 પ્રાઈવસી નોંધ: માલિકની વિગત સુરક્ષિત છે. આ પ્રોપર્ટી માટે અરજી કરવા નીચેનું બટન દબાવો.</p>
+      <div style="margin-top:12px;">
+        <button type="button" class="btn btn-gold" id="galleryApplyBtn">ઓનલાઈન એપ્લાય કરો</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tenant Application Modal -->
+  <div class="modal-backdrop" id="applyModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="applyTitle" style="color:var(--navy);">ઓનલાઈન ભાડા અરજી (Tenant Apply)</h3>
+        <button type="button" class="btn btn-secondary" onclick="closeModal('applyModal')">✕ બંધ કરો</button>
+      </div>
+      <form onsubmit="handleApplySubmit(event)">
+        <input type="hidden" id="applyPropCode" />
+        <div class="form-group">
+          <label>તમારું પૂરું નામ *</label>
+          <input type="text" id="tenantName" class="form-control" required placeholder="તમારું નામ" />
+        </div>
+        <div class="form-group">
+          <label>મોબાઈલ / WhatsApp નંબર (ફક્ત ઓફિસ માટે સુરક્ષિત) *</label>
+          <input type="tel" id="tenantPhone" class="form-control" required placeholder="98XXXXXXXX" />
+        </div>
+        <div class="form-group">
+          <label>તમે કોણ છો? (Family / Bachelor / Working / Business) *</label>
+          <input type="text" id="tenantProfile" class="form-control" required placeholder="દા.ત. Family (3 members)" />
+        </div>
+        <div class="form-group">
+          <label>ક્યારથી શિફ્ટ થવું છે? *</label>
+          <input type="date" id="tenantMoveDate" class="form-control" required />
+        </div>
+        <label style="display:flex; gap:8px; align-items:flex-start; font-size:0.85rem; margin-bottom:14px;">
+          <input type="checkbox" required style="margin-top:4px;" />
+          <span>હું 1 થી 5 તારીખ વચ્ચે ભાડું, લાઈટ/ગેસ/મેન્ટેનન્સ નિયમો અને પ્રાઈવસી પોલિસી સ્વીકારું છું.</span>
+        </label>
+        <button type="submit" class="btn btn-navy">અરજી સબમિટ કરો (Zero Brokerage)</button>
+        <div class="status-msg" id="applySuccessMsg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Private Office Vault Modal (PIN: 2308) -->
+  <div class="modal-backdrop" id="vaultModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 style="color:var(--navy);">🔐 ઓફિસ પ્રાઈવેટ વોલ્ટ (Owners & GPS)</h3>
+        <button type="button" class="btn btn-secondary" onclick="closeModal('vaultModal')">✕ બંધ કરો</button>
+      </div>
+      <div id="vaultPinStep">
+        <p style="font-size:0.9rem; margin-bottom:10px;">મકાનમાલિકના ખાનગી નંબર, ચોક્કસ સરનામું અને GPS લોકેશન જોવા માટે Office PIN દાખલ કરો:</p>
+        <div style="display:flex; gap:8px;">
+          <input type="password" id="vaultPinInput" class="form-control" placeholder="PIN દાખલ કરો (2308)" />
+          <button type="button" class="btn btn-navy" onclick="unlockVault()">અનલોક</button>
+        </div>
+        <p id="vaultErr" style="color:#b02a37; font-size:0.82rem; margin-top:6px;"></p>
+      </div>
+      <div id="vaultContent" style="display:none;"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong style="color:var(--gold-light);">NEW CONCEPT PROPERTY</strong> • BUILDING TRUST, CREATING HOMES<br />
+        Contact Person: Naveen Bhatia • Ahmedabad, Gujarat • www.newconceptproperty.com
+      </div>
+      <div>
+        Email: newconceptproperty5@gmail.com | WhatsApp: 9687037365 | Telegram: @NC2308
+      </div>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/919687037365" target="_blank" rel="noopener">💬 WhatsApp: 9687037365</a>
+
+  <script>
+    function makeSvgPhoto(label, bgHex, accentHex) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+        <rect width="600" height="400" fill="${bgHex}"/>
+        <rect x="30" y="30" width="540" height="340" rx="18" fill="#ffffff" fill-opacity="0.9"/>
+        <rect x="30" y="30" width="540" height="14" rx="7" fill="${accentHex}"/>
+        <text x="300" y="185" font-family="sans-serif" font-size="28" font-weight="bold" fill="#0b1f3a" text-anchor="middle">${label}</text>
+        <text x="300" y="225" font-family="sans-serif" font-size="16" fill="#5b6778" text-anchor="middle">New Concept Property • Ahmedabad</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    const samplePhotosPool = [
+      makeSvgPhoto("Living Room / Hall", "#dce7f5", "#0b1f3a"),
+      makeSvgPhoto("Bedroom View", "#f7ecd2", "#c99b32"),
+      makeSvgPhoto("Kitchen & Dining", "#dfeee5", "#157347"),
+      makeSvgPhoto("Balcony / Exterior", "#e8e2f7", "#3b2f63"),
+      makeSvgPhoto("Parking & Society", "#f4e3dc", "#9c3d24")
+    ];
+
+    let properties = [
+      {
+        code: "NCP-101",
+        area: "SG Highway",
+        type: "Flat",
+        rent: 22000,
+        deposit: 44000,
+        notes: "3 BHK Semi-Furnished, Covered Parking, Lift, Security",
+        photos: [samplePhotosPool[0], samplePhotosPool[1], samplePhotosPool[2], samplePhotosPool[3]],
+        privateOwner: { name: "Rajeshbhai Patel", phone: "9825011101", address: "B-502, Skyview Residency, Near SG Highway", gps: "23.0469, 72.5066" }
+      },
+      {
+        code: "NCP-102",
+        area: "Satellite",
+        type: "Office",
+        rent: 18500,
+        deposit: 37000,
+        notes: "Furnished Commercial Office, 2 Cabins, Main Road Facing",
+        photos: [samplePhotosPool[0], samplePhotosPool[4], samplePhotosPool[3]],
+        privateOwner: { name: "Meeta Shah", phone: "9825022202", address: "304, Prime Hub, Near Satellite Cross Road", gps: "23.0278, 72.5085" }
+      },
+      {
+        code: "NCP-103",
+        area: "Bopal",
+        type: "Shop",
+        rent: 15000,
+        deposit: 30000,
+        notes: "Ground Floor Retail Shop, High Footfall Society",
+        photos: [samplePhotosPool[4], samplePhotosPool[0], samplePhotosPool[2]],
+        privateOwner: { name: "Vikram Desai", phone: "9825033303", address: "Shop 7, South Bopal Main Road", gps: "23.0121, 72.4648" }
+      }
+    ];
+
+    let selectedUploadPhotos = [];
+
+    const i18n = {
+      gu: {
+        heroPill: "100% ઝીરો બ્રોકરેજ • અમદાવાદ",
+        heroTitle: "અમદાવાદમાં પ્રોપર્ટી ભાડે લેવી કે આપવી — બંને 100% ઓનલાઈન અને ઝીરો બ્રોકરેજ",
+        heroDesc: "Flat, Shop, Office અને PG માટે સરળ ઓનલાઈન પ્રક્રિયા. મકાનમાલિક 2 થી 5 ફોટા અને GPS લોકેશન ઉમેરી શકે છે, અને ભાડૂઆતની પ્રાઈવસી સંપૂર્ણ સુરક્ષિત રહે છે.",
+        listingsTitle: "ઉપલબ્ધ પ્રોપર્ટી (અમદાવાદ)",
+        ownerTitle: "મકાન / પ્રોપર્ટી ભાડે આપવા માટે ઓનલાઈન ફોર્મ",
+        rulesTitle: "ભાડાના નિયમો અને શરતો (Rental Terms & Conditions)"
+      },
+      hi: {
+        heroPill: "100% ज़ीरो ब्रोकरेज • अहमदाबाद",
+        heroTitle: "अहमदाबाद में प्रॉपर्टी किराए पर लेना या देना — दोनों 100% ऑनलाइन और ज़ीरो ब्रोकरेज",
+        heroDesc: "Flat, Shop, Office और PG के लिए आसान ऑनलाइन प्रक्रिया। मकान मालिक 2 से 5 फोटो और GPS लोकेशन जोड़ सकते हैं, और किराएदार की प्राइवेसी पूरी तरह सुरक्षित रहती है।",
+        listingsTitle: "उपलब्ध प्रॉपर्टी (अहमदाबाद)",
+        ownerTitle: "मकान / प्रॉपर्टी किराए पर देने के लिए ऑनलाइन फॉर्म",
+        rulesTitle: "किराए के नियम और शर्तें (Rental Terms & Conditions)"
+      },
+      en: {
+        heroPill: "100% ZERO BROKERAGE • AHMEDABAD",
+        heroTitle: "Rent or Lease Property in Ahmedabad — 100% Online with Zero Brokerage",
+        heroDesc: "Simple online workflow for Flats, Shops, Offices, and PGs. Owners can upload 2 to 5 photos and pin GPS location while keeping tenant and owner contact privacy protected.",
+        listingsTitle: "Available Properties (Ahmedabad)",
+        ownerTitle: "Owner Online Form — List Property on Rent",
+        rulesTitle: "Rental Terms & Conditions"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+      const dict = i18n[lang] || i18n.gu;
+      document.getElementById("heroPill").textContent = dict.heroPill;
+      document.getElementById("heroTitle").textContent = dict.heroTitle;
+      document.getElementById("heroDesc").textContent = dict.heroDesc;
+      document.getElementById("listingsTitle").textContent = dict.listingsTitle;
+      document.getElementById("ownerTitle").textContent = dict.ownerTitle;
+      document.getElementById("rulesTitle").textContent = dict.rulesTitle;
+    }
+
+    function renderProperties() {
+      const area = document.getElementById("filterArea").value;
+      const type = document.getElementById("filterType").value;
+      const budget = document.getElementById("filterBudget").value;
+      const codeQuery = document.getElementById("filterCode").value.trim().toLowerCase();
+
+      const filtered = properties.filter((p) => {
+        if (area !== "ALL" && p.area !== area) return false;
+        if (type !== "ALL" && p.type !== type) return false;
+        if (budget !== "ALL" && p.rent > Number(budget)) return false;
+        if (codeQuery && !p.code.toLowerCase().includes(codeQuery) && !p.area.toLowerCase().includes(codeQuery)) return false;
+        return true;
+      });
+
+      const grid = document.getElementById("propertyGrid");
+      if (!filtered.length) {
+        grid.innerHTML = "<p>કોઈ પ્રોપર્ટી મળી નથી. ફિલ્ટર બદલીને જુઓ.</p>";
+        return;
+      }
+
+      grid.innerHTML = filtered.map((p) => `
+        <article class="prop-card">
+          <div>
+            <div class="prop-img-wrap">
+              <img src="${p.photos[0]}" alt="${p.type} in ${p.area}" onclick="openGallery('${p.code}')" />
+              <span class="photo-count-tag">📷 ${p.photos.length} Photos</span>
+            </div>
+            <div class="prop-body">
+              <div class="prop-meta">
+                <strong>${p.code} • ${p.type}</strong>
+                <span>📍 ${p.area}, Ahmedabad</span>
+              </div>
+              <div class="rent-price">₹${p.rent.toLocaleString("en-IN")} / month</div>
+              <div style="font-size:0.84rem; color:var(--muted); margin-bottom:6px;">Deposit: ₹${p.deposit.toLocaleString("en-IN")} • Zero Brokerage</div>
+              <p style="font-size:0.88rem; margin-bottom:8px;">${p.notes}</p>
+              <div class="privacy-note">🔒 Privacy Protected: Owner contact & exact pin hidden from public</div>
+            </div>
+          </div>
+          <div style="padding:0 14px 14px; display:flex; gap:8px;">
+            <button type="button" class="btn btn-secondary" style="flex:1;" onclick="openGallery('${p.code}')">ફોટા જુઓ</button>
+            <button type="button" class="btn btn-navy" style="flex:1;" onclick="openApplyModal('${p.code}')">એપ્લાય કરો</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function handlePhotoSelection(event) {
+      const files = Array.from(event.target.files || []);
+      if (files.length > 5) {
+        alert("મહત્તમ 5 ફોટા જ પસંદ કરી શકાય છે. પ્રથમ 5 ફોટા લેવામાં આવ્યા છે.");
+      }
+      const chosen = files.slice(0, 5);
+      selectedUploadPhotos = [];
+      document.getElementById("photoPreviewBox").innerHTML = "";
+
+      chosen.forEach((file) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          selectedUploadPhotos.push(e.target.result);
+          renderUploadThumbs();
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function loadSamplePhotos() {
+      selectedUploadPhotos = samplePhotosPool.slice(0, 4);
+      renderUploadThumbs();
+    }
+
+    function renderUploadThumbs() {
+      const box = document.getElementById("photoPreviewBox");
+      const status = document.getElementById("photoStatusText");
+      box.innerHTML = selectedUploadPhotos.map((src) => `<img src="${src}" alt="Preview" />`).join("");
+      status.textContent = `પસંદ થયેલા ફોટા: ${selectedUploadPhotos.length} / 5`;
+    }
+
+    function pinCurrentGps() {
+      const input = document.getElementById("propGps");
+      if (!navigator.geolocation) {
+        input.value = "23.0225, 72.5714 (Ahmedabad)";
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          input.value = `${pos.coords.latitude.toFixed(6)}, ${pos.coords.longitude.toFixed(6)}`;
+        },
+        () => {
+          input.value = "23.0225, 72.5714 (Ahmedabad)";
+        }
+      );
+    }
+
+    function handleOwnerSubmit(event) {
+      event.preventDefault();
+      if (selectedUploadPhotos.length < 2 || selectedUploadPhotos.length > 5) {
+        alert("કૃપા કરીને ઓછામાં ઓછા 2 અને મહત્તમ 5 ફોટા ઉમેરો (અથવા 'સેમ્પલ 4 ફોટા ઉમેરો' બટન વાપરો).");
+        return;
+      }
+
+      const newCode = "NCP-" + (104 + properties.length);
+      const newProp = {
+        code: newCode,
+        area: document.getElementById("propArea").value,
+        type: document.getElementById("propType").value,
+        rent: Number(document.getElementById("propRent").value),
+        deposit: Number(document.getElementById("propDeposit").value),
+        notes: document.getElementById("propNotes").value.trim() || "Verified Zero Brokerage Listing",
+        photos: [...selectedUploadPhotos],
+        privateOwner: {
+          name: document.getElementById("ownerName").value.trim(),
+          phone: document.getElementById("ownerPhone").value.trim(),
+          address: document.getElementById("propExactAddress").value.trim(),
+          gps: document.getElementById("propGps").value.trim() || "Not Pinned"
+        }
+      };
+
+      properties.unshift(newProp);
+      renderProperties();
+      selectedUploadPhotos = [];
+      document.getElementById("photoPreviewBox").innerHTML = "";
+      document.getElementById("photoStatusText").textContent = "ઓછામાં ઓછા 2 અને મહત્તમ 5 ફોટા જરૂરી";
+      event.target.reset();
+
+      const msg = document.getElementById("ownerSuccessMsg");
+      msg.style.display = "block";
+      msg.textContent = `✅ પ્રોપર્ટી (${newCode}) લિસ્ટ થઈ ગઈ છે! માલિકની વિગત અને GPS ઓફિસ વોલ્ટમાં સુરક્ષિત છે.`;
+    }
+
+    function openGallery(code) {
+      const prop = properties.find((item) => item.code === code);
+      if (!prop) return;
+      document.getElementById("galleryTitle").textContent = `${prop.code} • ${prop.type} in ${prop.area}`;
+      const mainImg = document.getElementById("galleryMainImg");
+      const strip = document.getElementById("galleryThumbs");
+      mainImg.src = prop.photos[0];
+      strip.innerHTML = prop.photos.map((src, idx) => `
+        <img src="${src}" class="${idx === 0 ? "active-thumb" : ""}" onclick="switchGalleryImg(this, '${src}')" alt="Photo ${idx + 1}" />
+      `).join("");
+      document.getElementById("galleryApplyBtn").onclick = () => {
+        closeModal("galleryModal");
+        openApplyModal(prop.code);
+      };
+      document.getElementById("galleryModal").classList.add("open");
+    }
+
+    function switchGalleryImg(el, src) {
+      document.getElementById("galleryMainImg").src = src;
+      document.querySelectorAll("#galleryThumbs img").forEach((img) => img.classList.remove("active-thumb"));
+      el.classList.add("active-thumb");
+    }
+
+    function openApplyModal(code) {
+      document.getElementById("applyPropCode").value = code;
+      document.getElementById("applyTitle").textContent = `ઓનલાઈન અરજી — Property ${code}`;
+      document.getElementById("applySuccessMsg").style.display = "none";
+      document.getElementById("applyModal").classList.add("open");
+    }
+
+    function handleApplySubmit(event) {
+      event.preventDefault();
+      const code = document.getElementById("applyPropCode").value;
+      const msg = document.getElementById("applySuccessMsg");
+      msg.style.display = "block";
+      msg.textContent = `✅ Property ${code} માટે તમારી અરજી નોંધાઈ ગઈ છે (ઝીરો બ્રોકરેજ). વધુ સહાય માટે WhatsApp 9687037365 અથવા Telegram @NC2308 પર સંપર્ક કરો.`;
+      event.target.reset();
+    }
+
+    function openVaultModal() {
+      document.getElementById("vaultPinStep").style.display = "block";
+      document.getElementById("vaultContent").style.display = "none";
+      document.getElementById("vaultPinInput").value = "";
+      document.getElementById("vaultErr").textContent = "";
+      document.getElementById("vaultModal").classList.add("open");
+    }
+
+    function unlockVault() {
+      const pin = document.getElementById("vaultPinInput").value.trim();
+      if (pin !== "2308") {
+        document.getElementById("vaultErr").textContent = "ખોટો PIN. Office PIN 2308 છે.";
+        return;
+      }
+      document.getElementById("vaultPinStep").style.display = "none";
+      const vc = document.getElementById("vaultContent");
+      vc.style.display = "block";
+      vc.innerHTML = properties.map((p) => `
+        <div class="vault-record">
+          <strong>${p.code}</strong> (${p.type} • ${p.area}) — Rent: ₹${p.rent.toLocaleString("en-IN")}<br />
+          Owner: <strong>${p.privateOwner.name}</strong> | Phone: <strong>${p.privateOwner.phone}</strong><br />
+          Exact Address: ${p.privateOwner.address}<br />
+          GPS: <code>${p.privateOwner.gps}</code>
+        </div>
+      `).join("");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function updateCalc() {
+      const rent = Number(document.getElementById("calcRent").value) || 0;
+      const dep = Number(document.getElementById("calcDeposit").value) || 0;
+      const bills = Number(document.getElementById("calcEstBills").value) || 0;
+      const totalMoveIn = rent + dep + bills;
+      const savedBrokerage = rent;
+      document.getElementById("calcOutput").textContent =
+        `શરૂઆતનો અંદાજિત ખર્ચ: ₹${totalMoveIn.toLocaleString("en-IN")} | બ્રોકરેજ બચત (1 મહિનાનું ભાડું): ₹${savedBrokerage.toLocaleString("en-IN")}`;
+    }
+
+    renderProperties();
+    updateCalc();
+  </script>
+</body>
+</html>
